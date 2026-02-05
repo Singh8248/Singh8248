@@ -1,5 +1,5 @@
 
-## 🌐 Socials:
+## 🌐 Socials:  An incisive and versatile DevOps Engineer with 8.5+ years of experience.
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/VivekBisht) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/VivekBisht) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vivekemails17@gmail.com) 
 
 # 💻 Tech Stack:
